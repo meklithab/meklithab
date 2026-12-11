@@ -1,4 +1,4 @@
-## Hi👋, I'm Meklit Habtamu
+## Hi, I'm Meklit Habtamu
 Software Engineer | AI/ML Enthusiast | Full-Stack & Mobile Developer
 ## Languages and Tools
 <p align="left">
